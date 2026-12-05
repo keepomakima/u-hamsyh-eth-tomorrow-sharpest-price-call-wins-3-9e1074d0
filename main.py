@@ -8,8 +8,8 @@ of the verified Dec 5 cascade ($1,546.59 -> $1,253.92, drop $292.67;
 0.382 x $292.67 = $111.80; $1,253.92 + $111.80 = $1,365.72 ~= $1,366).
 The first bounce already topped at $1,421.88 and failed, so the level
 is proven resistance; the flush low $1,243.20 (Binance daily low) is
-the named downside invalidation, and a close back above $1,421.88
-opens $1,547 (the day's open). Flows are against a bigger bounce:
+the named invalidation, checked on a 4h close. Flows are against a
+bigger bounce:
 $604M of ETH liquidations in 24h, a 14th straight ETF outflow
 ($957.4M since Nov 16), and OKX open interest down $132M in an hour
 while accounts stayed long.
@@ -27,8 +27,8 @@ ENTRY = (
     "outflow ($957.4M since Nov 16); OKX open interest fell $132M "
     "in an hour while accounts stayed long, and the first bounce already "
     "topped at $1,421.88 and failed, so the second bounce stalls at 38.2% "
-    "of the $292.67 drop: $1,253.92 + $111.80 = $1,366. A close below "
-    "$1,243.20 voids it; above $1,421.88 opens $1,547."
+    "of the $292.67 drop: $1,253.92 + $111.80 = $1,366. A 4h close below "
+    "$1,243.20 voids it."
 )
 
 
